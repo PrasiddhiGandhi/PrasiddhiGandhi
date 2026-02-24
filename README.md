@@ -24,6 +24,7 @@ I focus on translating business problems into structured analytical solutions us
 ### 📊 Featured Projects
 **📈 Customer Lifetime Value Prediction (R)**
 Built a forward-looking predictive model to identify customers likely to become high-value in the upcoming quarter.
+
 **- Tools: R, Logistic Regression, Random Forest, pROC**
 - Processed 500,000+ e-commerce transactions
 - Engineered behavioural features (recency, frequency, revenue, order value)
@@ -48,6 +49,7 @@ Developed an interactive executive dashboard analysing company-wide financial an
 
 **📈 Customer Spending & Predictive Analytics (R)**
 Developed statistical models to analyse drivers of customer spending and forecast future revenue.
+
 **-Tools: R, Linear Regression**
 - Analysed 2,000+ customer transactions
 - Achieved R² ≈ 0.85 with strong model fit
@@ -61,6 +63,7 @@ Developed statistical models to analyse drivers of customer spending and forecas
 
 **🤖 Decision Analytics – Multi-Criteria Robot Selection (MCDA)**
 Applied structured decision-making frameworks to evaluate autonomous delivery robot prototypes.
+
 **-Tools: R, Weighted Sum Model (WSM), TOPSIS**
 - Evaluated 7 prototypes across operational and financial criteria
 - Built weighted scoring model aligned with strategic priorities
